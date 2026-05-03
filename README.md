@@ -16,9 +16,3 @@ Simulates 1-year price paths for an equal-weighted equity portfolio using geomet
 pip install numpy pandas yfinance matplotlib
 python MonteCarloSimulation.py
 ```
-
-## Tickers
-
-Default: `AAPL, GOOG, NVDA, MSFT, AMZN`
-
-Swap in the commented-out line for a meme-stock basket, or replace with any list of valid Yahoo Finance tickers.
